@@ -1,0 +1,20 @@
+{
+    "john": {
+        "id": "c39009d1-cc81-4fb6-b692-dc66c22af62c",
+        "username": "john",
+        "password": "$2b$08$obMkIi2sBmdcVxhEQS7uh.hwJrWoFeAP5L8pm2fKMq9VxaJ/HQA4W",
+        "full_name": null,
+        "language": "en",
+        "created_at": "2026-03-28 20:45:17.007510",
+        "contacts": []
+    },
+    "sherzod": {
+        "id": "fc8d12a5-aa3f-47ce-84bd-5e845f4d7a8e",
+        "username": "sherzod",
+        "password": "$2b$08$RT4pwR9vdzsPOtDgvAY6hOhBb5rGjAzB0Q5GGItb/Cykl9.cOJKaa",
+        "full_name": null,
+        "language": "en",
+        "created_at": "2026-03-28 20:45:24.474712",
+        "contacts": []
+    }
+}
